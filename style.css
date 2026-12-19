@@ -3,4 +3,6 @@ aside{
   width:200px;
   color: white;
   background-color: navy;
+  min-height:100vh;
 }
+

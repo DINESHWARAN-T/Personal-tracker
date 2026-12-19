@@ -15,6 +15,7 @@ aside button{
   width: 100%;
   color:white;
   cursor: pointer;
+  background-color: #14213D;
 }
 main{
   display: flex;

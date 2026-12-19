@@ -22,6 +22,7 @@ main{
 .welcome-banner{
   background-color:light blue;
   flex: 1;
+  height: 100px;
 }
   
   

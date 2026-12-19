@@ -2,7 +2,15 @@ aside{
   margin-left:5px;
   width:200px;
   color: white;
-  background-color: navy;
+  background-color: #14213D;
   min-height:100vh;
+  display: flex;
+  flex-direction:column;
+}
+aside button{
+  display:block;
+  width: 100%;
+  color:white;
+  cursor: pointer;
 }
 

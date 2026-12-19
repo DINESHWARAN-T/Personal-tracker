@@ -1,3 +1,6 @@
+body{
+  display:flex;
+}
 aside{
   margin-left:5px;
   width:200px;
@@ -13,4 +16,13 @@ aside button{
   color:white;
   cursor: pointer;
 }
+main{
+  display: flex;
+}
+.welcome-banner{
+  background-color:light blue;
+  flex: 1;
+}
+  
+  
 
